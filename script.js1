@@ -1,0 +1,14 @@
+// Explore More button - redirect to Gallery page
+const exploreBtn = document.querySelector(".buttons button:first-child");
+
+exploreBtn.addEventListener("click", function () {
+  window.location.href = "Gallery.html";
+});
+
+
+// Shop Now button - message
+const shopBtn = document.querySelector(".buttons button:last-child");
+
+shopBtn.addEventListener("click", function () {
+  alert("Shopping feature will be available soon. Follow JK Mandala Art for updates 🛍️");
+});
